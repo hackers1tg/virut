@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>virut</title>
+</head>
+<body>
+  <h1>Chào mừng đến với bình nguyên vô tận!</h1>
+  <p>Đòi lấy tiền t???</p>
+  <p>Bấm vào <a href="https://Virutt.com">đây</a> để bị hack.</p>
+</body>
+</html>
